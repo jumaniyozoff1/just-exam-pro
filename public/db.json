@@ -1,0 +1,1952 @@
+[
+  {
+    "id": 1,
+    "question": "Gidravlika fani suyuqliklarning qanday holatlardagi muvozanat va harakat qonuniyatlarini o'rganadi?",
+    "options": [
+      "Gazlarning harorat hamda bosim o'zgarish jarayonini o'rganadi.",
+      "Suyuqliklar hamda ularning qattiq jismlarga ta'sirini o'rganadi.",
+      "Qattiq jismlarning elastik va mustahkam holatini o'rganadi.",
+      "Inshootlarning poydevoriga tushadigan og'irlikni o'rganadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 2,
+    "question": "Gidravlika atamasi qaysi qadimgi tildan olingan bo'lib suv hamda quvur ma'nolarini anglatadi?",
+    "options": [
+      "Lotincha aqua hamda ductus atamalari birikmasidan olingan.",
+      "Grekcha xyudor hamda aulos so'zlari birikmasidan olingan.",
+      "Boshqa qadimgi sharq tillaridagi so'z turkumidan olingan.",
+      "Fransuzcha hamda nemischa muhandislik atamasidan olingan."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 3,
+    "question": "Suyuqliklarning nisbiy tinch holatdagi muvozanat qonuniyatlarini fanning qaysi bo'limi o'rganadi?",
+    "options": [
+      "Gidrostatika bo'limi hisoblanadi.",
+      "Gidrodinamika sohasi sanaladi.",
+      "Kinematika bo'limi hisoblanadi.",
+      "Aerodinamika sohasi sanaladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 4,
+    "question": "Gidravlika fanida birinchi ilmiy asar hisoblangan Suzuvchi jismlar risolasini kim yozgan?",
+    "options": [
+      "Qadimgi yunon olimi Arximed.",
+      "Uyg'onish davri olimi Leonardo.",
+      "Mashhur italyan olimi Galiley.",
+      "Gollandiyalik olim Simon Stevin."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 5,
+    "question": "Suyuqlik harakati va o'lchanishi nomli muhim ilmiy asar muallifi hisoblangan olim kim?",
+    "options": [
+      "Qadimgi yunon faylasufi olimi Arximed hisob.",
+      "Mashhur fransuz tadqiqotchisi Blez Paskal.",
+      "Buyuk ingliz fizik va matematik Isaak Nyuton.",
+      "Uyg'onish davri olimi Leonardo da Vinchi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 6,
+    "question": "Kichik teshikdan oqayotgan yopishqoq bo'lmagan suyuqlik tezligini birinchi bo'lib kim aniqlagan?",
+    "options": [
+      "Mashhur italyan olimi E. Torrichelli.",
+      "Gollandiyalik olim Simon Stevin ham.",
+      "Fransuz matematik olimi Blez Paskal.",
+      "Rus fizigi hamda kimyogari Lomonosov."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 7,
+    "question": "Suyuqliklarda bosimning barcha yo'nalishlarda teng tarqalish qonunini yaratgan olim kim?",
+    "options": [
+      "Buyuk ingliz olimi Nyuton yaratgan.",
+      "Shveytsariyalik Bernulli yaratgan.",
+      "Nemis tadqiqotchisi Veysbax yaratgan.",
+      "Fransuz olimi Blez Paskal yaratgan."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 8,
+    "question": "Suyuqliklardagi ichki ishqalanish tushunchasini 1686-yilda birinchi bo'lib taklif etgan olim kim?",
+    "options": [
+      "Peterburg akademigi Daniel Bernulli.",
+      "Buyuk ingliz olimi Isaak Nyuton.",
+      "Mashhur matematik Leonard Eyler hisob.",
+      "Fransuz gidravlik olimi Antuan Shezi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 9,
+    "question": "Nafas olish nomli dissertatsiya yozib gidrodinamika bo'limiga birinchi bo'lib kim asos solgan?",
+    "options": [
+      "Mashhur olim I. S. Gromeka hisoblanadi.",
+      "Taniqli kimyogar olim D. I. Mendeleyev.",
+      "Rus olimi Nikolay Jukovskiy hisoblanadi.",
+      "Peterburg akademigi Daniel Bernulli hisoblanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 10,
+    "question": "Qohira yaqinidagi Ravzo orolida Nil daryosi suvi sathini o'lchaydigan nilometrni kim yasagan?",
+    "options": [
+      "Qadimgi rimlik muhandis olimlar.",
+      "Buyuk alloma Ahmad al-Farg'oniy.",
+      "Markaziy osiyolik boshqa me'morlar.",
+      "O'rta asr Yevropa olimlari hamda."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 11,
+    "question": "Tomchilanuvchi suyuqliklarning asosiy fizik xususiyatlaridan biri qanday ifodalanadi?",
+    "options": [
+      "Erkin sirtga ega bo'lmay tez tarqaladi.",
+      "Bosim ta'sirida hajmi oz o'zgaradi.",
+      "Cho'zuvchi kuchlarga qarshilik qiladi.",
+      "Harorat o'zgarganda hajmi ortib boradi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 12,
+    "question": "Suvning zichligi eng katta qiymatga qanday harorat ko'rsatkichida ega bo'ladi?",
+    "options": [
+      "Selsiy bo'yicha 4 gradus haroratda.",
+      "Muzlash harorati bo'lgan 0 gradusda.",
+      "Xona harorati hisoblangan 20 gradusda.",
+      "Qaynash harorati bo'lgan 100 gradusda."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 13,
+    "question": "Suyuqlikning hajm birligiga teng miqdorining og'irligi nima deb ataladi?",
+    "options": [
+      "Suyuqlikning zichlik ko'rsatkichidir.",
+      "Solishtirma hajm me'yori hisoblanadi.",
+      "Dinamik qovushqoqlik mezoni sanaladi.",
+      "Solishtirma og'irlik kattaligi deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 14,
+    "question": "Suyuqlikning hajm birligiga to'g'ri keladigan tinch holatdagi massasi qanday nomlanadi?",
+    "options": [
+      "Solishtirma og'irlik deb ataladi.",
+      "Suyuqlikning zichligi deb ataladi.",
+      "Hajmiy siqilish koeffitsiyenti bu.",
+      "Sirt taranglik koeffitsiyenti bu."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 15,
+    "question": "Suyuqlikning harakatiga qarshilik ko'rsatuvchi ichki ishqalanish xossasi nima deb ataladi?",
+    "options": [
+      "Hajmiy siqilish xossasi bu.",
+      "Sirt tarangligi xossasi bu.",
+      "Qovushqoqlik xossasi sanaladi.",
+      "Oquvchanlik xususiyati bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 16,
+    "question": "Suyuqlik hajmining sirtlariga ta'sir etuvchi bosim va ishqalanish kuchlari qanday kuchlardir?",
+    "options": [
+      "Yuzaki kuchlar turkumiga kiradi.",
+      "Massa kuchlari turkumiga kiradi.",
+      "Inersiya kuchlari turkumiga kiradi.",
+      "Og'irlik kuchlari turkumiga kiradi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 17,
+    "question": "Suyuqlik hajmining har bir zarrasiga ta'sir etuvchi og'irlik va inersiya kuchlari qanday kuchlardir?",
+    "options": [
+      "Yuzaki kuchlar turkumiga kiradi.",
+      "Reaksiya kuchlari turkumiga kiradi.",
+      "Massa kuchlari turkumiga kiradi.",
+      "Bosim kuchlari turkumiga kiradi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 18,
+    "question": "Gidrostatik bosimning birinchi asosiy xossasiga ko'ra u yuzaga qanday yo'naladi?",
+    "options": [
+      "Suyuqlik erkin sirtiga urinma bo'yicha.",
+      "Ta'sir qilayotgan yuzaga normal bo'yicha.",
+      "Idish devorining qiyalik burchagiga mos.",
+      "Ixtiyoriy burchak ostida tasodifiy holda."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 19,
+    "question": "Gidrostatik bosimning ikkinchi asosiy xossasiga ko'ra u ko'rilayotgan nuqtada qanday qiymatga ega?",
+    "options": [
+      "Vertikal yo'nalishda eng katta hisob.",
+      "Barcha yo'nalishlar bo'yicha tengdir.",
+      "Gorizontal yo'nalishda kichik bo'ladi.",
+      "Koordinata o'qlarida turlicha bo'ladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 20,
+    "question": "Suyuqliklar muvozanatining differensial tenglamasini 1755-yilda birinchi bo'lib kim kashf qilgan?",
+    "options": [
+      "Shveytsariyalik Daniel Bernulli.",
+      "Fransuz mexanigi Antuan Shezi.",
+      "Mashhur matematik Leonard Eyler.",
+      "Ingliz fizik olimi Isaak Nyuton."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 21,
+    "question": "Tinch turgan suyuqliklar uchun har qanday gorizontal tekislik qanday sirt hisoblanadi?",
+    "options": [
+      "P'ezometrik nishablik sirti hisoblanadi.",
+      "Kinetik energiya sirti hisoblanadi.",
+      "Urinma zo'riqish sirti hisoblanadi.",
+      "Bosimi teng bo'lgan sirt hisoblanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 22,
+    "question": "Vertikal o'q atrofida aylanayotgan idishdagi suyuqlikning erkin sirti qanday shaklni oladi?",
+    "options": [
+      "Qiya tekislik shaklini oladi.",
+      "Aylanma paraboloid shaklini oladi.",
+      "Gorizontal tekislik shaklini oladi.",
+      "Egzoz sferik sirt shaklini oladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 23,
+    "question": "Tekis tezlanuvchan harakat qilayotgan idishdagi suyuqlikning erkin sirti qanday shaklda bo'ladi?",
+    "options": [
+      "Aylanma paraboloid shaklida bo'ladi.",
+      "Gorizontal tekislik shaklida bo'ladi.",
+      "Qiya tekislik shaklida bo'ladi.",
+      "Sferik sirt shaklida bo'ladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 24,
+    "question": "Aylanayotgan idish ichidagi suyuqlik zarralariga qanday massa kuchlari ta'sir ko'rsatadi?",
+    "options": [
+      "Og'irlik hamda markazdan qochma kuchlar.",
+      "Ishqalanish hamda yuzaki kuchlar ham.",
+      "Molekulyar sirt taranglik kuchlari ham.",
+      "Havoning qarshilik ko'rsatish kuchlari."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 25,
+    "question": "Suyuqlik muvozanatda bo'lganda uning ichki qatlamlarida qanday zo'riqishlar nolga teng bo'ladi?",
+    "options": [
+      "Gidrostatik bosim zo'riqishlari.",
+      "Urinma ishqalanish zo'riqishlari.",
+      "Normal siqilish zo'riqishlari.",
+      "Yuzaki bosim zo'riqishlari ham."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 26,
+    "question": "Suyuqlikdagi gidrostatik bosim kushi SI sistemasida qaysi birlikda o'lchanadi?",
+    "options": [
+      "Paskal birligida aniqlanadi.",
+      "Nyuton birligida aniqlanadi.",
+      "Kilogramm birligida o'lchanadi.",
+      "Metr birligida aniqlanadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 27,
+    "question": "Gidrostatik bosim p va o'rtacha gidrostatik bosim p_o'r bir-biridan qanday farq qiladi?",
+    "options": [
+      "Cheksiz kichik miqdorga farq qiladi.",
+      "Aynan ikki baravar farq qiladi.",
+      "Zichlik ko'rsatkichicha farqlanadi.",
+      "Harorat o'zgarishicha farqlanadi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 28,
+    "question": "Suyuqlik muvozanati differensial tenglamalarida X, Y, Z belgilar nimani anglatadi?",
+    "options": [
+      "Yuzaki bosim kuchlari yig'indisini.",
+      "Suyuqlik zarrachalari tezliklarini.",
+      "Idish devorining reaksiya kuchlarini.",
+      "Birlik massa kuchlari proyeksiyasini."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 29,
+    "question": "Aylanayotgan idishdagi suyuqlikning bosimi teng sirtlari qanday kesimda parabolalar hosil qiladi?",
+    "options": [
+      "Vertikal tekislik bilan kesishganda.",
+      "Gorizontal tekislik bilan kesishganda.",
+      "Qiya tekislik bilan kesishganda.",
+      "Erkin sirtga urinma tekislikda."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 30,
+    "question": "Aylanayotgan idishdagi bosimi teng sirtlar gorizontal tekislik bilan kesishganda nima hosil bo'ladi?",
+    "options": [
+      "Parabolik egri chiziqlar hosil bo'ladi.",
+      "To'g'ri chiziqli kesmalar keladi.",
+      "Giperbolik egri chiziqlar shakllanadi.",
+      "Konsentrik aylanalar shakllanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 31,
+    "question": "Idishda tinch turgan suyuqlikka faqat qaysi massa kuchi ta'sir etadi?",
+    "options": [
+      "Og'irlik kuchi ta'sir etadi.",
+      "Markazdan qochma kuch keladi.",
+      "Inersiya kuchi hisoblanadi.",
+      "Ishqalanish kuchi ta'sir qiladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 32,
+    "question": "Tekis tezlanuvchan harakatdagi idishda bosimi teng sirtlarning burchagi qanday topiladi?",
+    "options": [
+      "Munosabat tg alfa = g / a orqali.",
+      "Munosabat tg alfa = a / g orqali.",
+      "Munosabat tg alfa = a * g orqali.",
+      "Munosabat tg alfa = a + g orqali."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 33,
+    "question": "Suyuqlik muvozanatining Eyler differensial tenglamasi nechta tenglamalar sistemasidan iborat?",
+    "options": [
+      "Uchta tenglamadan tashkil topgan.",
+      "Ikkita tenglamadan tashkil topgan.",
+      "To'rtta tenglamadan tashkil topgan.",
+      "Bitta tenglamadan tashkil topgan."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 34,
+    "question": "Ochiq idishdagi tinch turgan suyuqlikning havo bilan chegaralangan yuqori sirti nima deyiladi?",
+    "options": [
+      "P'ezometrik sirt deyiladi.",
+      "Erkin sirt deb nomlanadi.",
+      "Neytral sirt deyiladi.",
+      "Bosim epyurasi deyiladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 35,
+    "question": "Gidrostatikaning asosiy tenglamasi p = p0 + gamma * h formulasi nimani ifodalaydi?",
+    "options": [
+      "Suyuqlik oqimining kinetik energiyasini beradi.",
+      "Uzunlik bo'yicha ishqalanish yo'qotishini beradi.",
+      "P'ezometrik hamda gidravlik nishablikni beradi.",
+      "Suyuqlik ichidagi absolyut bosimni ifodalaydi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 36,
+    "question": "Paskal qonuniga muvofiq suyuqlikka berilgan tashqi bosim qanday tarqaladi?",
+    "options": [
+      "Suyuqlikning barcha nuqtalariga o'zgarmasdan.",
+      "Idishning tubiga tomon tez ortib boradi.",
+      "Idishning yon devorlariga ortib uzatiladi.",
+      "Chuqurlik ortishi bilan kamayib boradi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 37,
+    "question": "P'ezometrik balandlik p / gamma ko'rinishida nimani ifodalab beradi?",
+    "options": [
+      "Tezlik bosimi balandligini beradi.",
+      "Geometrik balandlik miqdorini beradi.",
+      "Ishqalanish yo'qotishi balandligini beradi.",
+      "Gidrostatik bosim ustunini ifodalaydi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 38,
+    "question": "Gidrostatik paradoks hodisasida idish tubiga tushadigan bosim kushi nimaga bog'liq?",
+    "options": [
+      "Idish shakli hamda idish hajmiga ham.",
+      "Suyuqlik chuqurligi hamda tub yuzasiga.",
+      "Suyuqlikning umumiy og'irlik qiymatiga.",
+      "Idish devorlarining tayyorlangan turiga."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 39,
+    "question": "Absolyut bosim va atmosfera bosimi orasidagi musbat farq nima deyiladi?",
+    "options": [
+      "Vakuumometrik bosim ko'rsatkichi bu.",
+      "P'ezometrik bosim balandligi sanaladi.",
+      "Gidrodinamik dinamik bosim sanaladi.",
+      "Ortiqcha manometrik bosim deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 40,
+    "question": "Atmosfera bosimidan absolyut bosimning kichik bo'lgan ayirmasi qanday nomlanadi?",
+    "options": [
+      "Ortiqcha bosim deb ataladi.",
+      "Manometrik bosim deb ataladi.",
+      "Vakuumometrik bosim deb ataladi.",
+      "Gidrostatik bosim deb ataladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 41,
+    "question": "Gidrostatik bosim p va chuqurlik h orasidagi bog'lanish qanday ko'rinishga ega?",
+    "options": [
+      "Kvadratik bog'lanishdan iborat bo'ladi.",
+      "Chiziqli bog'lanishdan iborat bo'ladi.",
+      "Logarifmik bog'lanishdan iborat bo'ladi.",
+      "Ko'rsatkichli bog'lanishdan iborat."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 42,
+    "question": "P'ezometr asbobi suyuqliklardagi qanday bosimni o'lchash uchun ishlatiladi?",
+    "options": [
+      "Suyuqlikning tezlik bosimini o'lchashga.",
+      "Atmosfera bosimi qiymatini o'lchashga.",
+      "Ortiqcha p'ezometrik bosimni o'lchashga.",
+      "Dinamik o'rtacha bosimni aniqlashga."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 43,
+    "question": "Gidrostatik paradoks hodisasini birinchi bo'lib har taraflama tushuntirgan olim kim?",
+    "options": [
+      "Fransuz olimi Blez Paskal hisoblanadi.",
+      "Ingliz olimi Isaak Nyuton sanaladi.",
+      "Shveytsariyalik Bernulli hisoblanadi.",
+      "Italiyalik E. Torrichelli sanaladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "inferred",
+    "needsReview": true
+  },
+  {
+    "id": 44,
+    "question": "Atmosfera bosimi ostidagi ochiq idishdagi suyuqlik sirtida p0 nimaga teng?",
+    "options": [
+      "Nolga teng bo'lgan qiymatga keladi.",
+      "Atmosfera bosimi pa qiymatiga teng.",
+      "Manometrik bosim ko'rsatkichiga.",
+      "Vakuum bosimi ko'rsatkichiga kelsa."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 45,
+    "question": "Suyuqlik ichidagi p'ezometrik balandlik qaysi asbob yordamida bevosita ko'rsatiladi?",
+    "options": [
+      "Ochiq p'ezometrik naycha asbobi.",
+      "Venturi suv o'lchagichi asbobi.",
+      "Gidrometrik pirildoq asbobi bu.",
+      "Pito nayshasi apparati orqali."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 46,
+    "question": "Manometr asbobi yordamida idishdagi qanday bosim ko'rsatkichi o'lchanadi?",
+    "options": [
+      "Suyuqlikning tezlik bosimi o'lchanadi.",
+      "Vakuumometrik bosim o'lchanadi.",
+      "Geometrik balandlik nishabi o'lchanadi.",
+      "Ortiqcha gidrostatik bosim o'lchanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 47,
+    "question": "Vakuumometr asbobi qanday hollarda bosimni o'lchash uchun qo'llaniladi?",
+    "options": [
+      "Bosim atmosferadan katta bo'lganda.",
+      "Bosim nolga teng bo'lib qolganda.",
+      "Tezlik juda yuqori bo'lib ketganda.",
+      "Bosim atmosferadan kichik bo'lganda."
+    ],
+    "correctIndex": 3,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 48,
+    "question": "Atmosfera bosimi pa ning standart texnik qiymati taxminan nimaga teng?",
+    "options": [
+      "50,5 kilopaskal qiymatiga teng.",
+      "101,3 kilopaskal qiymatiga teng.",
+      "200,8 kilopaskal qiymatiga teng.",
+      "10,3 kilopaskal qiymatiga teng."
+    ],
+    "correctIndex": 1,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 49,
+    "question": "Gidrostatik bosim epyurasi gorizontal sirt uchun qanday ko'rinishda bo'ladi?",
+    "options": [
+      "Uchburchak shaklida bo'ladi.",
+      "Trapetsiya shaklida bo'ladi.",
+      "To'g'ri to'rtburchak ko'rinishida.",
+      "Parabola ko'rinishida bo'ladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 50,
+    "question": "Gidrostatik bosim epyurasi vertikal tekis sirt uchun qanday shaklga ega?",
+    "options": [
+      "To'g'ri to'rtburchak shakliga.",
+      "Parabolik shaklga ega bo'ladi.",
+      "Uchburchak shakliga ega bo'ladi.",
+      "Aylanma sirt shakliga keladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 51,
+    "question": "Tekis qiya sirtga tushadigan gidrostatik bosim kushi P formulada nimaga teng?",
+    "options": [
+      "Suyuqlik zichligi hamda idish balandligi ko'paytmasiga.",
+      "Sirt yuzasi va og'irlik markazidagi bosim ko'paytmasiga.",
+      "Erkin sirt yuzasi va suyuqlik hajmi ko'paytmasiga teng.",
+      "Suyuqlik sarfi hamda harakat kesimi ko'paytmasiga teng."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 52,
+    "question": "Egri sirtga tushadigan gidrostatik bosim kuchining gorizontal tashkil etuvchisi nimaga teng?",
+    "options": [
+      "Sirtning vertikal tekislikdagi proyeksiyasiga tushadigan kuchga.",
+      "Bosim tanasidagi suyuqlik og'irligiga teng bo'lgan kuchga ham.",
+      "Suyuqlik erkin sirtidagi atmosfera bosimi kuchiga teng bo'lgan.",
+      "Idish tubiga tushadigan gidrostatik bosim kuchiga teng bo'lgan."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 53,
+    "question": "Egri sirtga tushadigan bosim kuchining vertikal tashkil etuvchisi nimaga teng?",
+    "options": [
+      "Sirtning vertikal proyeksiyasi kuchiga teng.",
+      "Suyuqlik erkin sirti yuzasi og'irligiga teng.",
+      "Idish devorining reaksiya kuchlariga teng.",
+      "Bosim tanasidagi suyuqlik og'irligiga teng."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 54,
+    "question": "Gidrostatik bosim teng ta'sir etuvchi kuchining qo'yilish nuqtasi nima deyiladi?",
+    "options": [
+      "Og'irlik markazi nuqtasi deyiladi.",
+      "Bosim markazi nuqtasi deyiladi.",
+      "Metamarkaz nuqtasi deb ataladi.",
+      "Suv sig'imi markazi deb ataladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 55,
+    "question": "Tekis qiya sirt uchun bosim markazi og'irlik markaziga nisbatan qayerda joylashadi?",
+    "options": [
+      "Og'irlik markazidan pastda bo'ladi.",
+      "Og'irlik markazidan yuqorida bo'ladi.",
+      "Og'irlik markazi yonida joylashgan.",
+      "Erkin sirtning ustida joylashadi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 56,
+    "question": "Sirt gorizontal bo'lgan xususiy holda og'irlik markazi va bosim markazi qanday joylashadi?",
+    "options": [
+      "Bosim markazi pastda joylashadi.",
+      "Bosim markazi yuqorida joylashadi.",
+      "Bir-biri bilan ustma-ust tushadi.",
+      "Eksentrisitet maksimal bo'ladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 57,
+    "question": "Biror sirt yoki kontur bo'yicha bosim taqsimlanishining grafik ifodasi nima deyiladi?",
+    "options": [
+      "P'ezometrik nishablik deyiladi.",
+      "Gidravlik nishablik deyiladi.",
+      "Tezlik epyurasi deb ataladi.",
+      "Bosim epyurasi deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 58,
+    "question": "Bosim markazining og'irlik markazidan siljish masofasi eksentrisitet e nimaga bog'liq?",
+    "options": [
+      "Suyuqlik zichligi hamda haroratiga.",
+      "Inersiya momenti va statik momentga.",
+      "Atmosfera bosimi hamda hajmiga ham.",
+      "Quvur diametri hamda uzunligiga ham."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 59,
+    "question": "Egri sirt uchun bosim tanasi deganda qanday hajm tushuniladi?",
+    "options": [
+      "Butun idish egallagan hajm hisoblanadi.",
+      "Egri sirt va erkin sirt orasidagi hajm.",
+      "Quvurdagi suyuqlik sarfi hajmi sanaladi.",
+      "Idish tubiga tushadigan suv hajmi bu."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 60,
+    "question": "Vertikal tekis devorga tushadigan gidrostatik bosim epyurasi qanday shaklda bo'ladi?",
+    "options": [
+      "To'g'ri to'rtburchak shaklida bo'ladi.",
+      "Teng yonli trapetsiya shaklida bo'ladi.",
+      "To'g'ri burchakli uchburchak shaklida.",
+      "Aylanma paraboloid shaklida bo'ladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 61,
+    "question": "Gidrostatik bosim epyurasining yuzasi qiymat jihatidan nimani ifodalab beradi?",
+    "options": [
+      "Sirtga tushadigan bosim kuchini.",
+      "Suyuqlikning kinetik energiyasini.",
+      "P'ezometrik nishablik qiymatini.",
+      "Suyuqlik harakatining tezligini."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 62,
+    "question": "Ikki tomondan har xil h1 va h2 suv sathlari bo'lganda devorga qanday kuch ta'sir qiladi?",
+    "options": [
+      "Atmosfera bosim kushi hisoblanadi.",
+      "Ichki ishqalanish kushi hisoblanadi.",
+      "Teng ta'sir etuvchi bosim kushi.",
+      "Molekulyar sirt kushi hisoblanadi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 63,
+    "question": "Tekis vertikal shitga tushadigan bosim kushi chizig'i qayerdan o'tadi?",
+    "options": [
+      "Devorning eng yuqori nuqtasidan ham.",
+      "Bosim epyurasi og'irlik markazidan.",
+      "Devorning eng pastki nuqtasidan ham.",
+      "Suyuqlik erkin sirti chizig'idan."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 64,
+    "question": "Doiraviy tekis sirt uchun bosim markazi uning geometrik markazidan qayerda bo'ladi?",
+    "options": [
+      "Geometrik markazdan yuqoriroqda bo'ladi.",
+      "Geometrik markazning o'zida bo'ladi.",
+      "Doira radiusi uchida joylashgan bo'ladi.",
+      "Geometrik markazdan pastroqda bo'ladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 65,
+    "question": "Gidrotexnika inshootlaridagi zadvijka hamda shitlarni hisoblashda qaysi ko'rsatkich zarur?",
+    "options": [
+      "Suyuqlikning harorat ko'rsatkichi bu.",
+      "Havoning namlik ko'rsatkichi hisob.",
+      "Quvurning ichki g'adir-budurligi bu.",
+      "Bosim markazining koordinatasi zarur."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 66,
+    "question": "Vertikal to'rtburchak shit uchun bosim markazi poydevordan qanday balandlikda bo'ladi?",
+    "options": [
+      "Chuqurlikning yarmi balandligida.",
+      "Chuqurlikning to'rtdan birida ham.",
+      "Chuqurlikning uchdan bir qismida.",
+      "Erkin sirtning o'zi balandligida."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 67,
+    "question": "Arximed qonuniga ko'ra suyuqlikka botirilgan jismga ta'sir etuvchi kuch nimaga teng?",
+    "options": [
+      "Jismning havodagi og'irlik qiymatiga.",
+      "Erkin sirtidagi atmosfera bosimiga.",
+      "Idish devorining reaksiya kuchiga.",
+      "Jism siqib chiqargan suyuqlik og'irligiga."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 68,
+    "question": "Agar jismning solishtirma og'irligi suyuqliknikidan kichik bo'lsa jism qanday holatda bo'ladi?",
+    "options": [
+      "Suyuqlik sirtida qalqib yuradi.",
+      "Suyuqlikning tubiga cho'kadi.",
+      "Suyuqlik ichida suzib yuradi.",
+      "Idish devoriga yopishib qoladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 69,
+    "question": "Agar jism va suyuqlik solishtirma og'irliklari teng bo'lsa jism qanday holatda bo'ladi?",
+    "options": [
+      "Suyuqlik sirtida qalqib yuradi.",
+      "Suyuqlikning tubiga cho'kadi.",
+      "Suyuqlik ichida suzib yuradi.",
+      "Idishdan tashqariga otiladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 70,
+    "question": "Jismning solishtirma og'irligi suyuqliknikidan katta bo'lsa jism qanday holatda bo'ladi?",
+    "options": [
+      "Suyuqlik sirtida qalqib yuradi.",
+      "Suyuqlikning tubiga cho'kadi.",
+      "Suyuqlik ichida suzib yuradi.",
+      "Erkin sirt ustida muallaq turadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 71,
+    "question": "Suzayotgan jism qiyalanganida bosim kuchi yo'nalishining suzish o'qi bilan kesishish nuqtasi nima deyiladi?",
+    "options": [
+      "Metamarkaz nuqtasi deyiladi.",
+      "Og'irlik markazi deyiladi.",
+      "Suv sig'imi markazi deyiladi.",
+      "Bosim markazi deb ataladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 72,
+    "question": "Metamarkaz og'irlik markazidan yuqorida joylashgan bo'lsa suzayotgan jism qanday holatda bo'ladi?",
+    "options": [
+      "Noturg'un muvozanat holatida bo'ladi.",
+      "Turg'un muvozanat holatida bo'ladi.",
+      "Ag'dariluvchi holatda bo'ladi bu.",
+      "Lappasiga cho'kuvchi holatda bo'ladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 73,
+    "question": "Suzish tekisligi bilan jism sirtining kesishish chizig'i nima deb ataladi?",
+    "options": [
+      "Metamarkaziy chiziq deyiladi.",
+      "Suzish o'qi chizig'i deyiladi.",
+      "Bosim epyurasi chizig'i.",
+      "Vater chiziq deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 74,
+    "question": "Jismning suyuqlikka botgan qismining og'irlik markaziga qo'yilgan nuqta nima deb ataladi?",
+    "options": [
+      "Suv sig'imi markazi deyiladi.",
+      "Jism og'irlik markazi deyiladi.",
+      "Metamarkaz nuqtasi deyiladi.",
+      "Erkin sirt markazi deyiladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 75,
+    "question": "Metamarkaz va og'irlik markazi orasidagi masofa nima deb ataladi?",
+    "options": [
+      "Metamarkaziy radius deyiladi.",
+      "P'ezometrik balandlik deyiladi.",
+      "Geometrik balandlik deyiladi.",
+      "Metamarkaziy balandlik deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 76,
+    "question": "Metamarkaz va suv sig'imi markazi orasidagi masofa nima deb ataladi?",
+    "options": [
+      "Metamarkaziy radius deyiladi.",
+      "Metamarkaziy balandlik deyiladi.",
+      "Eksentrisitet masofasi deyiladi.",
+      "P'ezometrik balandlik deyiladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 77,
+    "question": "Arximed qonuniga asosan siqib chiqaruvchi kuch jismning qaysi ko'rsatkichiga bog'liq?",
+    "options": [
+      "Jismning botish chuqurligiga bog'liq.",
+      "Atmosfera bosimi qiymatiga bog'liq.",
+      "Idish devorining shakliga bog'liq.",
+      "Suyuqlikka botgan hajmiga bog'liq."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 78,
+    "question": "Idish notekis yoki egri chiziqli harakat qilganda suyuqlik muvozanati nima deyiladi?",
+    "options": [
+      "Absolyut tinchlik deyiladi.",
+      "Barqaror harakat deyiladi.",
+      "Nisbiy tinchlik deyiladi.",
+      "Laminar harakat deyiladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 79,
+    "question": "Nisbiy tinchlikdagi suyuqlik zarralariga og'irlik kuchidan tashqari qanday kuch ta'sir etadi?",
+    "options": [
+      "Molekulyar sirt taranglik kushi.",
+      "Viskozlik ichki ishqalanish kushi.",
+      "Inersiya yoki markazdan qochma kuch.",
+      "Gidrodinamik bosim kushi keladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 80,
+    "question": "Metamarkaz og'irlik markazidan pastda bo'lsa paydo bo'ladigan moment qanday moment deyiladi?",
+    "options": [
+      "Tiklovchi moment deyiladi.",
+      "Ag'daruvchi moment deyiladi.",
+      "Inersiya momenti deyiladi.",
+      "Statik moment deyiladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 81,
+    "question": "Qalqib yuruvchi jismning suzuvchanlik xavfsizligini ta'minlovchi zaxira nima deyiladi?",
+    "options": [
+      "Metamarkaziy radius deyiladi.",
+      "Vater chiziq zapasi deyiladi.",
+      "Gidrostatik bosim zapasi bu.",
+      "Suzuvchanlik zapasi deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 82,
+    "question": "Shar shaklidagi jism suyuqlikda suzganda metamarkaz qayerda joylashadi?",
+    "options": [
+      "Og'irlik markazining ustida.",
+      "Suv sirtidan juda yuqorida.",
+      "Idishning eng pastki tubida.",
+      "Vater chiziqning ustida bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 83,
+    "question": "Kemalar turg'unligi va suzuvchanligi nazariyasini rivojlantirishga katta hissa qo'shgan rus olimi kim?",
+    "options": [
+      "Akademik A. N. Krilov hisoblanadi.",
+      "Kimyogar D. I. Mendeleyev sanaladi.",
+      "Matematik N. I. Lobachevskiy bu.",
+      "Muhandis V. G. Shuxov hisoblanadi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 84,
+    "question": "Gidrodinamikada oqayotgan suyuqlikning asosiy parametrlari qaysi ko'rsatkichlar hisoblanadi?",
+    "options": [
+      "Harorat va zichlik ko'rsatkichlari.",
+      "Bosim va tezlik ko'rsatkichlari.",
+      "Qovushqoqlik va siqilish moduli.",
+      "Sirt taranglik va massa birligi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 85,
+    "question": "Oqayotgan suyuqlik fazosining nuqtalarida tezlik va bosim vaqt bo'yicha o'zgarsa harakat qanday bo'ladi?",
+    "options": [
+      "Barqaror harakat deb ataladi.",
+      "Tekis harakat deb ataladi.",
+      "Beqaror harakat deb ataladi.",
+      "Laminar harakat deb ataladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 86,
+    "question": "Oqayotgan suyuqlik fazosining nuqtalarida tezlik va bosim vaqt bo'yicha o'zgarmasa harakat qanday bo'ladi?",
+    "options": [
+      "Beqaror harakat deb ataladi.",
+      "Notekis harakat deb ataladi.",
+      "Turbulent harakat deb ataladi.",
+      "Barqaror harakat deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 87,
+    "question": "Barqaror harakatda vaqt o'tishi bilan tezlik harakat yo'nalishi bo'yicha o'zgarsa harakat qanday bo'ladi?",
+    "options": [
+      "Tekis harakat deb ataladi.",
+      "Beqaror harakat deb ataladi.",
+      "Laminar harakat deb ataladi.",
+      "Notekis harakat deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 88,
+    "question": "Barqaror harakatda vaqt o'tishi bilan tezlik harakat yo'nalishi bo'yicha o'zgarmasa harakat qanday bo'ladi?",
+    "options": [
+      "Notekis harakat deb ataladi.",
+      "Beqaror harakat deb ataladi.",
+      "Tekis harakat deb ataladi.",
+      "Turbulent harakat deb ataladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 89,
+    "question": "Suyuqlik harakatlanayotgan fazoda har bir nuqtasida urinma tezlik vektoriga mos keluvchi egri chiziq nima deyiladi?",
+    "options": [
+      "Zarracha trayektoriyasi bu.",
+      "P'ezometrik chiziq deyiladi.",
+      "Napor chizig'i deb ataladi.",
+      "Oqim chizig'i deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 90,
+    "question": "Vaqt birligida harakat kesimidan oqib o'tgan suyuqlik miqdori nima deb ataladi?",
+    "options": [
+      "O'rtacha harakat tezligi bu.",
+      "Gidravlik radius qiymati bu.",
+      "Ho'llangan perimetr uzunligi.",
+      "Suyuqlik sarfi deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 91,
+    "question": "Suyuqlik oqimi ko'ndalang kesimining devorlar bilan tutashtiruvchi liniyasi nima deb ataladi?",
+    "options": [
+      "Ho'llangan perimetr deyiladi.",
+      "Harakat kesimi yuzasi bu.",
+      "Gidravlik radius chizig'i.",
+      "Oqim chizig'i konturi bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 92,
+    "question": "Harakat kesimi yuzasi omega ning ho'llangan perimetr chi ga nisbati nima deb ataladi?",
+    "options": [
+      "P'ezometrik nishablik bu.",
+      "Gidravlik radius deyiladi.",
+      "O'rtacha tezlik ko'rsatkichi.",
+      "Ekvivalent quvur diametri."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 93,
+    "question": "Suyuqlikning barqaror harakati uchun uzilmaslik tenglamasi v1 * omega1 = v2 * omega2 nimani bildiradi?",
+    "options": [
+      "O'rtacha tezliklar yuzalarga teskari.",
+      "O'rtacha tezliklar yuzalarga to'g'ri.",
+      "Tezliklar kvadratlari yuzalarga teng.",
+      "Harakat kesimlari o'zgarmas bo'ladi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 94,
+    "question": "Suyuqlik harakati faqat og'irlik kuchi ta'sirida bo'lib erkin sirtga ega bo'lsa harakat qanday bo'ladi?",
+    "options": [
+      "Bosimli harakat deb ataladi.",
+      "Laminar harakat deb ataladi.",
+      "Bosimsiz harakat deb ataladi.",
+      "Beqaror harakat deb ataladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 95,
+    "question": "Suyuqlik har tomondan devorlar bilan o'ralgan bo'lib erkin sirt bo'lmasa harakat qanday bo'ladi?",
+    "options": [
+      "Bosimli harakat deb ataladi.",
+      "Bosimsiz harakat deb ataladi.",
+      "Sekin o'zgaruvchan harakat.",
+      "Tinch muvozanat harakati bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 96,
+    "question": "To'liq to'lib oqayotgan doiraviy quvur uchun gidravlik radius R nimaga teng?",
+    "options": [
+      "Quvur diametrining yarmiga teng bu.",
+      "Quvur diametrining o'ziga teng bu.",
+      "Quvur radiusi kvadratiga teng bu.",
+      "Quvur diametrining to'rtdan biriga."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 97,
+    "question": "Suyuqlik harakati vaqtida zarrachalarning o'tgan izi va yo'li nima deb ataladi?",
+    "options": [
+      "Zarracha trayektoriyasi deyiladi.",
+      "Oqim chizig'i deb ataladi bu.",
+      "Oqim naychasi sirti deyiladi bu.",
+      "Harakat kesimi deyiladi bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 98,
+    "question": "Barqaror harakat vaqtida zarracha trayektoriyasi va oqim chizig'i qanday joylashadi?",
+    "options": [
+      "Bir-biriga perpendikulyar bo'ladi.",
+      "Ustma-ust tushgan holda joylashadi.",
+      "Muayyan burchak ostida kesishadi.",
+      "Bir-biriga parallel joylashadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 99,
+    "question": "Oqim kesimidagi barcha nuqtalarda tezlik bir xil bo'lgandagi sarfga teng tezlik nima deyiladi?",
+    "options": [
+      "Maksimal tezlik deb ataladi.",
+      "O'rtacha tezlik deb ataladi.",
+      "Kritik tezlik deb ataladi.",
+      "Pulsatsiyalanuvchi tezlik bu."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 100,
+    "question": "Ideal suyuqlik oqimchasi uchun D. Bernulli tenglamasi nimaning saqlanish qonunidir?",
+    "options": [
+      "Mexanik energiyaning saqlanish qonuni.",
+      "Suyuqlik massasining saqlanish qonuni.",
+      "Harakat miqdorining saqlanish qonuni.",
+      "Suyuqlik hajmining saqlanish qonuni."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 101,
+    "question": "Bernulli tenglamasidagi z geometrik balandlik nimani xarakterlab beradi?",
+    "options": [
+      "Solishtirma kinetik energiya balandligini.",
+      "Gidravlik yo'qotishlar balandligini ham.",
+      "P'ezometrik bosim nishabligi balandligini.",
+      "Solishtirma potensial energiya balandligini."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 102,
+    "question": "Bernulli tenglamasidagi p / gamma nima deb ataladi va nimani ko'rsatadi?",
+    "options": [
+      "Tezlik balandligi, kinetik energiyani.",
+      "P'ezometrik balandlik, bosim energiyasini.",
+      "Geometrik balandlik, joy energiyasini.",
+      "Gidravlik yo'qotish, ishqalanish holat."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 103,
+    "question": "Bernulli tenglamasidagi u^2 / (2g) hadi nima deb ataladi?",
+    "options": [
+      "P'ezometrik balandlik hisoblanadi.",
+      "Geometrik balandlik hisoblanadi.",
+      "Tezlik balandligi hisoblanadi.",
+      "Gidravlik yo'qotish hisoblanadi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 104,
+    "question": "Real suyuqlik oqimi uchun Bernulli tenglamasiga qanday qo'shimcha had kiritiladi?",
+    "options": [
+      "Gidravlik yo'qotish h_1-2 hadi.",
+      "Sirt taranglik koeffitsiyenti bu.",
+      "Hajmiy siqilish koeffitsiyenti bu.",
+      "Vakuumometrik bosim balandligi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 105,
+    "question": "Bernulli tenglamasidagi alfa koeffitsiyenti nimani hisobga olish uchun kiritiladi?",
+    "options": [
+      "Suyuqlikning harorat o'zgarishini.",
+      "Quvurning ichki zanglash darajasini.",
+      "Tezlikning nobirtekis tarqalishini.",
+      "Atmosfera bosimining tebranishini."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 106,
+    "question": "Ideal suyuqlik uchun oqimcha bo'ylab to'liq solishtirma energiya H qanday bo'ladi?",
+    "options": [
+      "Oqim bo'ylab doimo kamayib boradi.",
+      "Oqim bo'ylab doimo ortib boradi.",
+      "Tezlik kvadratiga bog'liq o'sadi.",
+      "O'zgarmas const bo'lib qoladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 107,
+    "question": "Real suyuqlik harakatlanganda oqim bo'ylab to'liq solishtirma energiya H qanday o'zgaradi?",
+    "options": [
+      "Ishqalanish hisobiga ortib boradi.",
+      "Ishqalanish hisobiga kamayadi.",
+      "O'zgarmasdan saqlanib qoladi bu.",
+      "Haroratga bog'liq ortib boradi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 108,
+    "question": "D. Bernulli o'zining mashhur tenglamasini nechanchi yilda e'lon qilgan?",
+    "options": [
+      "1738-yilda e'lon qilgan.",
+      "1686-yilda e'lon qilgan.",
+      "1806-yilda e'lon qilgan.",
+      "1913-yilda e'lon qilgan."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 109,
+    "question": "Real suyuqliklar uchun Bernulli tenglamasidagi alfa koeffitsiyenti qiymati qanday bo'ladi?",
+    "options": [
+      "Birdan katta bo'lib qoladi bu.",
+      "Birdan kichik bo'lib qoladi bu.",
+      "Nolga teng bo'lib qoladi bu.",
+      "Manfiy bo'lib qoladi turg'un emas."
+    ],
+    "correctIndex": 0,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 110,
+    "question": "Laminar harakat tartibida alfa koeffitsiyentining nazariy qiymati nimaga teng?",
+    "options": [
+      "1,0 ga teng deb olinadi.",
+      "0,5 ga teng deb olinadi.",
+      "3,0 ga teng deb olinadi.",
+      "2,0 ga teng deb olinadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 111,
+    "question": "Turbulent harakat tartibida alfa koeffitsiyentining amaliy qiymati taxminan qancha?",
+    "options": [
+      "2,05 va 2,50 orasida bo'ladi.",
+      "1,05 va 1,11 orasida bo'ladi.",
+      "0,15 va 0,30 orasida bo'ladi.",
+      "3,15 va 3,50 orasida bo'ladi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "inferred",
+    "needsReview": false
+  },
+  {
+    "id": 112,
+    "question": "Suyuqlik tinch turganda (v = 0) Bernulli tenglamasi qaysi tenglamaga aylanadi?",
+    "options": [
+      "Darsi-Veysbax qarshilik tenglamasiga.",
+      "Suyuqlikning uzilmaslik tenglamasiga.",
+      "Gidrostatikaning asosiy tenglamasiga.",
+      "Reynolds kritik soni tenglamasiga."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 113,
+    "question": "Bernulli tenglamasidagi har bir had qanday o'lchov birligida ifodalanadi?",
+    "options": [
+      "Uzunlik metr birligida.",
+      "Bosim Paskal birligida.",
+      "Kuch Nyuton birligida.",
+      "Tezlik metr sekundda."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 114,
+    "question": "Bernulli tenglamasi amaliy gidravlikada qanday asosiy masalani yechishga xizmat qiladi?",
+    "options": [
+      "Suyuqlik haroratini hisoblashga.",
+      "Quvur diametrini o'lchashga ham.",
+      "Bosim hamda tezlikni aniqlashga.",
+      "Havoning namligini topishga ham."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 115,
+    "question": "Bosim chizig'ining uzunlik birligiga to'g'ri kelgan pasayishi nima deb ataladi?",
+    "options": [
+      "P'ezometrik qiyalik deb ataladi.",
+      "Geometrik nishablik deyiladi bu.",
+      "Tezlik nishabligi deb ataladi bu.",
+      "Gidravlik qiyalik deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 116,
+    "question": "P'ezometrik chiziqning uzunlik birligiga to'g'ri kelgan pasayishi nima deb ataladi?",
+    "options": [
+      "Gidravlik qiyalik deyiladi bu.",
+      "Geometrik nishablik deyiladi bu.",
+      "Tezlik nishabligi deyiladi bu.",
+      "P'ezometrik qiyalik deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 117,
+    "question": "Suyuqlikning tekis harakati vaqtida gidravlik I va p'ezometrik Ip qiyaliklar qanday bo'ladi?",
+    "options": [
+      "Teng bo'lgan qiymatga ega bo'ladi.",
+      "Gidravlik qiyalik katta bo'ladi.",
+      "P'ezometrik qiyalik katta bo'ladi.",
+      "Ularning yig'indisi nolga tengdir."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 118,
+    "question": "Inersiya kuchi bilan qovushqoqlik kuchi nisbatini ifodalovchi o'lchamsiz mezon qaysi?",
+    "options": [
+      "Reynolds mezon soni hisoblanadi.",
+      "Frud mezon soni hisoblanadi.",
+      "Eyler mezon soni hisoblanadi.",
+      "Struxal mezon soni hisoblanadi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 119,
+    "question": "Inersiya kuchi bilan og'irlik kuchi nisbatini ifodalovchi o'lchamsiz mezon qaysi?",
+    "options": [
+      "Reynolds mezon soni hisoblanadi.",
+      "Frud mezon soni hisoblanadi.",
+      "Eyler mezon soni hisoblanadi.",
+      "Struxal mezon soni hisoblanadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 120,
+    "question": "Bosim kuchi bilan inersiya kuchi nisbatini ifodalovchi o'lchamsiz mezon qaysi?",
+    "options": [
+      "Reynolds mezon soni hisoblanadi.",
+      "Frud mezon soni hisoblanadi.",
+      "Struxal mezon soni hisoblanadi.",
+      "Eyler mezon soni hisoblanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 121,
+    "question": "Vaqt bo'yicha beqaror harakatlar uchun qo'llaniladigan o'lchamsiz mezon qaysi?",
+    "options": [
+      "Reynolds mezon soni hisoblanadi.",
+      "Frud mezon soni hisoblanadi.",
+      "Struxal mezon soni hisoblanadi.",
+      "Eyler mezon soni hisoblanadi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 122,
+    "question": "Quvurlardagi suyuqlik sarfini bosimlar farqi bo'yicha aniqlaydigan qurilma qaysi?",
+    "options": [
+      "Venturi suv o'lchagichi asbobi.",
+      "Pito va Prandtl nayshalari.",
+      "Gidrometrik pirildoq asbobi bu.",
+      "Aylanma xarakteristika asbobi."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 123,
+    "question": "Oqimning berilgan nuqtasidagi dinamik bosim va tezlikni o'lchovchi naysha qaysi?",
+    "options": [
+      "Prandtl hamda Pito nayshasi.",
+      "Venturi suv o'lchagichi bu.",
+      "Gidrometrik pirildoq asbobi bu.",
+      "Ochiq p'ezometr naychasi bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 124,
+    "question": "Ochiq kanallar hamda daryolarda suv harakat tezligini o'lchashda qaysi asbob ishlatiladi?",
+    "options": [
+      "Venturi suv o'lchagichi bu.",
+      "P'ezometrik naycha asbobi bu.",
+      "Diafragma shayba diskasi bu.",
+      "Gidrometrik pirildoq asbobi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 125,
+    "question": "Suyuqlik harakatida energiyaning yo'qolishi h_1-2 qanday asosiy turlarga bo'linadi?",
+    "options": [
+      "Uzunlik bo'yicha hamda mahalliy.",
+      "Issiqlik hamda ishqalanish turlari.",
+      "Bosim hamda tezlikdagi turlari.",
+      "Qovushqoqlik hamda zichlik turlari."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 126,
+    "question": "Laboratoriya sharoitida inshoot modelini sinash qaysi nazariyaga asoslanadi?",
+    "options": [
+      "Molekulyar issiqlik nazariyasiga ham.",
+      "Qattiq jism elastiklik nazariyasiga.",
+      "Gidrodinamik o'xshashlik nazariyasiga.",
+      "Nisbiylik hamda tortishish nazariyasiga."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 127,
+    "question": "O'xshash hodisalarda mos nuqtalardagi uzunliklar nisbati l1 / l2 nima deyiladi?",
+    "options": [
+      "Geometrik o'xshashlik doimiysi.",
+      "Kinematik o'xshashlik doimiysi.",
+      "Dinamik o'xshashlik doimiysi.",
+      "Vaqt o'xshashligi doimiysi bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 128,
+    "question": "O'xshash hodisalarda mos nuqtalardagi tezliklar nisbati v1 / v2 nima deyiladi?",
+    "options": [
+      "Kinematik o'xshashlik doimiysi.",
+      "Geometrik o'xshashlik doimiysi.",
+      "Dinamik o'xshashlik doimiysi.",
+      "Massa o'xshashligi doimiysi bu."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 129,
+    "question": "O'xshash hodisalarda mos nuqtalardagi kuchlar nisbati F1 / F2 nima deyiladi?",
+    "options": [
+      "Geometrik o'xshashlik doimiysi.",
+      "Kinematik o'xshashlik doimiysi.",
+      "Dinamik o'xshashlik doimiysi.",
+      "Vaqt o'xshashligi doimiysi bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 130,
+    "question": "Oqim torayganda tezlik ortib bosim kamayishi qaysi suv o'lchagich asosida yotadi?",
+    "options": [
+      "Gidrometrik pirildoq asbobi bu.",
+      "Ochiq p'ezometr naychasi apparati.",
+      "Aylanma rotor o'lchagich moslama.",
+      "Venturi hamda diafragma shayba."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 131,
+    "question": "Quvurdagi suyuqlik hajmiy sarfini o'lchashning eng sodda va aniq laboratoriya usuli qaysi?",
+    "options": [
+      "P'ezometrik nishablik usuli bu.",
+      "Grafik epyuralar qurish usuli.",
+      "O'lchov idishli hajmiy usul.",
+      "O'xshashlik mezonlari usuli bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 132,
+    "question": "Suyuqlik zarrachalari aralashmasdan qatlam-qatlam bo'lib harakat qilsa bu qanday harakat?",
+    "options": [
+      "Turbulent harakat deb ataladi.",
+      "Beqaror harakat deb ataladi.",
+      "Girdobli harakat deb ataladi.",
+      "Laminar harakat deb ataladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 133,
+    "question": "Doiraviy silindrik quvurlar uchun Reynolds quyi kritik soni Re_kr nimaga teng?",
+    "options": [
+      "10000 qiymatiga teng bo'ladi.",
+      "500 qiymatiga teng bo'ladi.",
+      "2320 qiymatiga teng bo'ladi.",
+      "100000 qiymatiga teng bo'ladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 134,
+    "question": "Reynolds soni Re < 2320 bo'lganda quvurdagi suyuqlik harakati qanday tartibda bo'ladi?",
+    "options": [
+      "Barqaror laminar harakat tartibida.",
+      "Barqarorlashgan turbulent tartibda.",
+      "O'tkinchi beqaror harakat tartibida.",
+      "Kavitatsiyali harakat tartibida ham."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 135,
+    "question": "Doiraviy quvurdagi laminar harakatda tezlik kesim bo'yicha qaysi qonunga bo'ysunadi?",
+    "options": [
+      "To'g'ri chiziqli taqsimlanishga.",
+      "Logarifmik taqsimlanish qonuniga.",
+      "O'zgarmas tekis taqsimlanishga bu.",
+      "Parabolik taqsimlanish qonuniga."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 136,
+    "question": "Doiraviy quvurdagi laminar harakatda maksimal tezlik v_max va o'rtacha tezlik v nisbati qanday?",
+    "options": [
+      "Maksimal hamda o'rtacha tezlik bir xil bo'ladi.",
+      "Maksimal tezlik o'rtachasidan uch baravar katta.",
+      "Maksimal tezlik o'rtachasidan ikki baravar katta.",
+      "Maksimal tezlik o'rtachasidan bir yarim baravar."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 137,
+    "question": "Laminar harakatda uzunlik bo'yicha bosim yo'qolishini aniqlovchi nazariy formula qaysi?",
+    "options": [
+      "Blazius formulasi hisoblanadi.",
+      "Puazeyl formulasi hisoblanadi.",
+      "Bord-Veysbax formulasi sanaladi.",
+      "Shezi formulasi hisoblanadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 138,
+    "question": "Doiraviy quvurdagi laminar harakatda urinma zo'riqish tau quvur o'qida nimaga teng?",
+    "options": [
+      "Eng katta qiymatga ega bo'ladi.",
+      "O'rtacha qiymatga ega bo'ladi.",
+      "Nolga teng qiymatga ega bo'ladi.",
+      "Zichlik ko'rsatkichiga teng bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 139,
+    "question": "Doiraviy quvurdagi laminar harakatda urinma zo'riqish tau qayerda eng katta bo'ladi?",
+    "options": [
+      "Quvurning ichki devor sirtida.",
+      "Quvurning qoq markaziy o'qida.",
+      "Quvurning kirish kesimida ham.",
+      "Suyuqlik erkin sirti chizig'ida."
+    ],
+    "correctIndex": 0,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 140,
+    "question": "Laminar harakatda bosim yo'qolishi h_l harakat tezligi v ning nechanchi darajasiga proporsional?",
+    "options": [
+      "Kvadratik ikkinchi darajasiga ham.",
+      "Birinchi darajasiga proporsional.",
+      "Darajasiz o'zgarmas miqdorga ham.",
+      "Uchinchi darajasiga proporsional."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 141,
+    "question": "Laminar harakat tartibida Darsi koeffitsiyenti lambda quvur devori g'adir-budirligiga bog'liqmi?",
+    "options": [
+      "G'adir-budirlikka bog'liq bo'ladi.",
+      "Logarifmik tarzda ortib boradi bu.",
+      "G'adir-budirlikka bog'liq emas.",
+      "Quvur diametriga to'g'ri keladi."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 142,
+    "question": "Tekis tirqishdagi laminar harakatda o'rtacha tezlik v va maksimal tezlik v_max nisbati qanday?",
+    "options": [
+      "O'rtacha tezlik maksimalning yarmiga teng bo'ladi.",
+      "O'rtacha tezlik maksimalning uchdan ikkisiga teng.",
+      "O'rtacha va maksimal tezlik bir xil bo'ladi bu.",
+      "O'rtacha tezlik maksimalning to'rtdan biriga teng."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 143,
+    "question": "Tor tirqishlarda suyuqlik devorida turg'un harakatsiz qatlam hosil bo'lib kesim torayishi nima deyiladi?",
+    "options": [
+      "Kavitatsiya hodisasi deyiladi.",
+      "Pulsatsiya hodisasi deyiladi.",
+      "Gidravlik zarba hodisasi bu.",
+      "Obliteratsiya hodisasi deyiladi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 144,
+    "question": "Suyuqlik quvurga kirgach laminar tezlik epyurasi to'liq shakllanadigan masofa nima deyiladi?",
+    "options": [
+      "Ekvivalent quvur uzunligi bu.",
+      "Gidravlik nishablik masofasi.",
+      "P'ezometrik bosim masofasi bu.",
+      "Boshlang'ich bo'lak uzunligi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 145,
+    "question": "Halqasimon tirqishda laminar oqayotgan suyuqlik sarfi Q nimaga bog'liq?",
+    "options": [
+      "Quvurning tashqi bo'yoq rangiga bog'liq.",
+      "Havoning namlik ko'rsatkichiga bog'liq.",
+      "Suyuqlikning erkin sirtiga bog'liqdir.",
+      "Bosimlar farqi hamda tirqish o'lchamiga."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 146,
+    "question": "Suyuqlik zarrachalari betartib va intensiv uyurmali harakat qilsa bu qanday harakat?",
+    "options": [
+      "Laminar harakat deb ataladi.",
+      "Tinch muvozanat harakati bu.",
+      "Turbulent harakat deb ataladi.",
+      "Nisbiy tinchlik harakati bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 147,
+    "question": "Reynolds soni Re > 10000 bo'lganda quvurdagi suyuqlik harakati qanday tartibda bo'ladi?",
+    "options": [
+      "Barqaror laminar harakat tartibida.",
+      "Barqarorlashgan turbulent tartibda.",
+      "O'tkinchi beqaror harakat tartibida.",
+      "Tinch muvozanat holatida bo'ladi bu."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 148,
+    "question": "Reynolds soni 2320 < Re < 10000 oralig'ida bo'lganda harakat tartibi qanday bo'ladi?",
+    "options": [
+      "Barqaror laminar harakat tartibida.",
+      "Kavitatsiyali harakat tartibida bu.",
+      "O'tkinchi harakat tartibida bo'ladi.",
+      "Tinch muvozanat holatida bo'ladi bu."
+    ],
+    "correctIndex": 2,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 149,
+    "question": "Quvurlarda uzunlik bo'yicha bosim yo'qolishini hisoblaydigan asosiy formula qaysi?",
+    "options": [
+      "Puazeyl formulasi hisoblanadi.",
+      "Bord teoremasi formulasi sanaladi.",
+      "Manning formulasi hisoblanadi.",
+      "Darsi-Veysbax formulasi hisoblanadi."
+    ],
+    "correctIndex": 3,
+    "answerSource": "document",
+    "needsReview": false
+  },
+  {
+    "id": 150,
+    "question": "Gidravlik silliq quvurlar uchun Darsi koeffitsiyentini hisoblaydigan mashhur empirik formula qaysi?",
+    "options": [
+      "Puazeyl formulasi hisoblanadi.",
+      "Blazius formulasi hisoblanadi.",
+      "Shifrson formulasi hisoblanadi.",
+      "Bord formulasi hisoblanadi."
+    ],
+    "correctIndex": 1,
+    "answerSource": "document",
+    "needsReview": false
+  }
+]
